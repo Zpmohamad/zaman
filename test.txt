@@ -1,1 +1,1 @@
-<pre>echo('mamad');</pre>
+<pre>system('id')</pre>
